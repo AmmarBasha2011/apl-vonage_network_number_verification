@@ -1,0 +1,20 @@
+{
+  "name": "vonage_network_number_verification",
+  "package": "vonage-network-number-verification",
+  "version": "1.0.0",
+  "title": "مكتبة vonage_network_number_verification — مكتبة vonage_network_number_verification للغة APL للغة APL",
+  "description": "مكتبة vonage_network_number_verification للغة APL. كلمات عربية للغة APL تلف حزمة vonage_network_number_verification.",
+  "entry": "vonage_network_number_verification_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vonage-network-number-verification"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vonage_network_number_verification"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_network_number_verification"
+}
