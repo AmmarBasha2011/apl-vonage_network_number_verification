@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة vonage_network_number_verification للغة APL
 
 مكتبة vonage_network_number_verification للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vonage_network_number_verification`.
